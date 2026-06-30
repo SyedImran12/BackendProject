@@ -1,0 +1,10 @@
+package com.resume.backend.resume_ai_backend.service;
+
+import java.io.IOException;
+import java.util.Map;
+
+public interface ResumeService {
+
+    Map<String, Object> generateResumeResponse(String userResumeDescription, String jobDescription, String template) throws IOException;
+
+}

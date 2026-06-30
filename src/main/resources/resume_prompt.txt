@@ -1,0 +1,76 @@
+Create one ATS-friendly IT resume as valid JSON only.
+
+Candidate profile:
+{{userDescription}}
+
+Target job description:
+{{jobDescription}}
+
+Rules:
+- Tailor the resume to the target job description.
+- Use important job keywords naturally in summary, skills, experience, and projects.
+- Stay truthful to the candidate profile. Do not invent employers, degrees, certifications, emails, phone numbers, or links.
+- Keep responsibilities concise and achievement focused.
+- Return JSON only. No markdown, no explanation, no code fence.
+
+Required JSON shape:
+{
+  "personalInformation": {
+    "fullName": "",
+    "email": "",
+    "phoneNumber": "",
+    "location": "",
+    "linkedIn": null,
+    "gitHub": null,
+    "portfolio": null
+  },
+  "summary": "",
+  "skills": [
+    { "title": "", "level": 3 }
+  ],
+  "experience": [
+    {
+      "jobTitle": "",
+      "company": "",
+      "location": "",
+      "duration": "",
+      "responsibility": "Bullet 1\nBullet 2\nBullet 3"
+    }
+  ],
+  "education": [
+    {
+      "degree": "",
+      "institution": "",
+      "location": "",
+      "graduationYear": ""
+    }
+  ],
+  "certifications": [
+    {
+      "title": "",
+      "issuingOrganization": "",
+      "year": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "",
+      "description": "",
+      "technologiesUsed": [],
+      "githubLink": null
+    }
+  ],
+  "achievements": [
+    {
+      "title": "",
+      "year": "",
+      "extraInformation": ""
+    }
+  ],
+  "languages": [
+    { "id": 1, "name": "" }
+  ],
+  "interests": [
+    { "id": 1, "name": "" }
+  ]
+}
